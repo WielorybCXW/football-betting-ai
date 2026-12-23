@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "football-betting-ai"
+version = "0.1.0"
+description = "Private, evidence-first football analytics and paper-betting system"
+requires-python = ">=3.12"
+dependencies = [
+  "aiogram>=3.13,<4",
+  "SQLAlchemy>=2.0,<3",
+  "pandas>=2.2,<4",
+  "numpy>=2.0,<3",
+  "scipy>=1.13,<2",
+  "python-dotenv>=1.0,<2",
+  "tzdata>=2024.1",
+  "pydantic-settings>=2.5,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0,<10", "pytest-cov>=5,<8"]
+
+[project.scripts]
+fbai = "app.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

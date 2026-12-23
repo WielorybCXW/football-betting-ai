@@ -1,0 +1,8 @@
+aiogram>=3.13,<4
+SQLAlchemy>=2.0,<3
+pandas>=2.2,<4
+numpy>=2.0,<3
+scipy>=1.13,<2
+python-dotenv>=1.0,<2
+tzdata>=2024.1
+pytest>=8.0,<10
